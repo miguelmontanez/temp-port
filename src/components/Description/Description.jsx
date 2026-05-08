@@ -38,11 +38,11 @@ export default function Description() {
         <motion.p variants={opacity} animate={isInView ? "open" : "closed"}>
           From e-commerce platforms to custom builds, I deliver solutions that don't just look great but drive measurable results. My expertise spans store optimization, conversion rate improvement, payment integration, and performance enhancement. Every project is built with clean code, attention to detail, and a focus on exceeding expectations and delivering real value to your business.
         </motion.p>
-        <div data-scroll data-scroll-speed={0.1}>
+        {/* <div data-scroll data-scroll-speed={0.1}>
           <Rounded className={styles.button} onClick={handleNavigate}>
             <p>Explore my work</p>
           </Rounded>
-        </div>
+        </div> */}
       </div>
     </div>
   );
