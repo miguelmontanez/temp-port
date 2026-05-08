@@ -308,11 +308,11 @@ export default function Projects() {
           </div>
 
           {/* "Let's Work Together" Button */}
-          <div className={styles.buttonDiv}>
+          {/* <div className={styles.buttonDiv}>
             <Rounded onClick={() => router.push("/contact")}>
               <p>Let’s Work Together</p>
             </Rounded>
-          </div>
+          </div> */}
         </div>
 
         {/* Modal / Cursor - Desktop Only */}

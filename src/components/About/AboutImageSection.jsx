@@ -54,12 +54,7 @@ export default function AboutImageSection() {
           <h1 className={styles.introduction}>
             Hello, I'm Danielle <br />
             <br />
-            I'm a value-driven Product Owner with 7+ years in B2B/B2C digital products
-            and digital transformation. My hybrid Product, Business & Tech profile makes me
-            the convergence point between business teams, IT, and clients. I combine AMOA
-            expertise with full-stack development skills (React, Drupal, MERN, Laravel,
-            Angular, Next.js) and proven business acumen to prioritize and deliver solutions
-            with measurable impact and ROI.
+            I'm a Senior E-commerce Developer building high-performing online stores across Shopify, WooCommerce, WordPress, and custom web technologies. My results-driven approach combines deep technical expertise with strong business acumen. I specialize in creating scalable, conversion-focused solutions tailored to your business goals. From small business stores to complex custom builds, I deliver clean, maintainable code with emphasis on performance, usability, and driving real revenue growth.
           </h1>
         </motion.div>
 

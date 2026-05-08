@@ -11,8 +11,8 @@ const dmSans = DM_Sans({
 });
 
 export const metadata = {
-  title: "Danielle Reth - Product Owner",
-  description: "Product Owner with 7+ years experience. AMOA expertise and full-stack development skills (Laravel, MERN, Angular, Next.js). Based in Paris.",
+  title: "Danielle Reth - Senior E-commerce Developer",
+  description: "Senior E-commerce Developer with 7+ years experience building high-performing online stores. Expert in Shopify, WooCommerce, React, Next.js. Specialized in conversion optimization and scalable solutions.",
 };
 
 export default function RootLayout({ children }) {
@@ -43,8 +43,8 @@ export default function RootLayout({ children }) {
         />
         <link rel="manifest" href="/site.webmanifest" />
 
-        <title>Danielle Reth - Product Owner Portfolio</title>
-        <meta name="description" content="Product Owner with 7+ years experience in Product Strategy. AMOA expertise and full-stack development skills (Laravel, MERN, Angular, Next.js). Based in Paris, available for freelance & contract missions." />
+        <title>Danielle Reth - Senior E-commerce Developer Portfolio</title>
+        <meta name="description" content="Senior E-commerce Developer with 7+ years experience building conversion-focused e-commerce solutions. Shopify, WooCommerce, React, Next.js expertise. Available for freelance & contract missions." />
       </head>
       <body style={{ margin: 0, padding: 0 }}>{children}</body>
     </html>

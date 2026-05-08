@@ -67,12 +67,9 @@ export default function AboutServices() {
               />
             </h5>
             <div className={styles.stripe}></div>
-            <h4 className={styles.isTitle}>Product Strategy & Roadmap Planning</h4>
+            <h4 className={styles.isTitle}>E-commerce Website Development</h4>
             <p className={styles.details}>
-            I define and prioritize product roadmaps that align technical feasibility with business
-            objectives. Using Agile/Scrum, OKRs, and data-driven prioritization (RICE/MoSCoW), I manage
-            backlogs, conduct product discovery, and coordinate UAT to deliver value with clear KPIs
-            and measurable business impact.
+            I design and build high-performing, scalable e-commerce solutions tailored to your business goals. From Shopify and WooCommerce stores to custom builds with React/Next.js, I create conversion-focused experiences that drive real results. Every store is optimized for performance, user experience, and revenue growth.
             </p>
           </motion.div>
 
@@ -94,12 +91,9 @@ export default function AboutServices() {
               />
             </h5>
             <div className={styles.stripe}></div>
-            <h4 className={styles.isTitle}>Technical Solutions Architecture</h4>
+            <h4 className={styles.isTitle}>Shopify & Theme Development</h4>
             <p className={styles.details}>
-            I design and implement scalable, performance-optimized web applications with a focus on
-            business impact. From REST APIs to full-stack platforms (React, Drupal 7-10, MERN,
-            Laravel, Angular, Next.js), I build solutions focused on conversion optimization and
-            user engagement, with CI/CD pipelines for continuous deployment.
+            I specialize in building custom Shopify stores and developing responsive theme solutions that blend aesthetics with functionality. Whether you need a complete store setup, custom theme development, app integrations, or performance optimization, I deliver solutions that maximize your store's potential and customer satisfaction.
             </p>
           </motion.div>
 
@@ -121,12 +115,9 @@ export default function AboutServices() {
               />
             </h5>
             <div className={styles.stripe}></div>
-            <h4 className={styles.isTitle}>Digital Transformation & AMOA Expertise</h4>
+            <h4 className={styles.isTitle}>Payment Integration & Optimization</h4>
             <p className={styles.details}>
-            I lead complex web ecosystem migrations and digital transformation initiatives, managing
-            technical execution while ensuring business continuity. Acting as the bridge between
-            technical and business teams, I conduct requirement workshops, align stakeholders across
-            international teams, and deliver solutions with measurable ROI.
+            I integrate robust payment solutions like Stripe, PayPal, and other gateways while implementing advanced customizations that enhance user experience. From checkout optimization to inventory management systems, I ensure your store operates seamlessly with features that drive conversions and customer loyalty.
             </p>
           </motion.div>
         </div>

@@ -20,10 +20,10 @@ const navItems = [
     title: "About",
     href: "/about",
   },
-  {
-    title: "Contact",
-    href: "/contact",
-  },
+  // {
+  //   title: "Contact",
+  //   href: "/contact",
+  // },
 ];
 
 export default function SideNavigation() {

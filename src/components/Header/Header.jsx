@@ -126,12 +126,12 @@ export default function Header({ styleType }) {
               <div className={currentStyles.indicator} />
             </div>
           </Magnetic>
-          <Magnetic>
+          {/* <Magnetic>
             <div className={currentStyles.el}>
               <Link href="/contact">Contact</Link>
               <div className={currentStyles.indicator} />
             </div>
-          </Magnetic>
+          </Magnetic> */}
         </nav>
 
         {/* Mobile Menu Toggle Button */}

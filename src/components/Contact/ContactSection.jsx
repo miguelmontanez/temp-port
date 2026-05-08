@@ -68,7 +68,7 @@ export default function ContactSection() {
       <div className={`${styles.layoutRow} ${styles.fadeUp}`}>
         <div className={styles.colLeft}>
           <h1 className={styles.mainHeading}>
-            <span>Let's align sales, product, and engineering around one roadmap</span>
+            <span>Let's build your high-performing e-commerce store that drives results</span>
           </h1>
         </div>
 
@@ -162,7 +162,7 @@ export default function ContactSection() {
                 label: "What services are you looking for ?",
                 name: "userServices",
                 type: "text",
-                placeholder: "Product Strategy, Technical Solutions, Digital Transformation ...",
+                placeholder: "E-commerce Development, Shopify, WooCommerce, Payment Integration ...",
               },
               {
                 idx: "05",

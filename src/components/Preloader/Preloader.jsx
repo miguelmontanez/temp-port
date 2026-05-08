@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { opacity, slideUp } from './anim';
 
-const words = ["Hello", "Bonjour", "Ciao", "Привет", "やあ", "Привiт", "Guten tag"]
+const words = ["Hello", "Loading.", "Loading..", "Loading...", "Loading....", "Loading....."]
 
 export default function Preloader() {
     const [index, setIndex] = useState(0);

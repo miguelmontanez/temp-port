@@ -155,7 +155,7 @@ export default function Footer() {
                 <h2>Let's align</h2>
               </span>
               <h2>sales and engineering</h2>
-              <div className={styles.buttonContainer}>
+              {/* <div className={styles.buttonContainer}>
                 <Rounded
                   onClick={handleNavigate}
                   backgroundColor="#334BD3"
@@ -163,28 +163,32 @@ export default function Footer() {
                 >
                   <p>Get in touch</p>
                 </Rounded>
-              </div>
+              </div> */}
             </div>
-            <div className={styles.nav}>
+            {/* <div className={styles.nav}>
               <Rounded>
                 <p>daniellereth.dev@gmail.com</p>
               </Rounded>
               <Rounded>
                 <p>+33 6 19 05 42 04</p>
               </Rounded>
-            </div>
+            </div> */}
             <div className={styles.info}>
               <div className={styles.versionLocation}>
                 <div className={styles.version}>
                   <h3>Version</h3>
-                  <p>2024 © Edition</p>
+                  <p>2025 © Edition</p>
                 </div>
                 <div className={styles.location}>
                   <h3>Location</h3>
-                  <p>Paris</p>
+                  <p>Selma, NC</p>
+                </div>
+                <div className={styles.location}>
+                  <h3>GitHub</h3>
+                  <p><a href="https://github.com/daniellereth" target="_blank" rel="noopener noreferrer">GitHub Profile</a></p>
                 </div>
               </div>
-              <div className={styles.socials}>
+              {/* <div className={styles.socials}>
                 <h3>Socials</h3>
                 <div className={styles.socialsLinks}>
                   <Magnetic>
@@ -203,7 +207,7 @@ export default function Footer() {
                     <p>Little Big Connection</p>
                   </Magnetic>
                 </div>
-              </div>
+              </div> */}
             </div>
           </div>
         </div>
@@ -224,7 +228,7 @@ export default function Footer() {
               </span>
               <h2>sales and engineering</h2>
               {/* Conditionally render motion.div or a plain div based on screen size */}
-              <motion.div style={{ x }} className={styles.buttonContainer}>
+              {/* <motion.div style={{ x }} className={styles.buttonContainer}>
                 <Rounded
                   onClick={handleNavigate}
                   backgroundColor="#334BD3"
@@ -232,28 +236,32 @@ export default function Footer() {
                 >
                   <p>Get in touch</p>
                 </Rounded>
-              </motion.div>
+              </motion.div> */}
             </div>
-            <div className={styles.nav}>
+            {/* <div className={styles.nav}>
               <Rounded>
                 <p>daniellereth.dev@gmail.com</p>
               </Rounded>
               <Rounded>
                 <p>+33 6 19 05 42 04</p>
               </Rounded>
-            </div>
+            </div> */}
             <div className={styles.info}>
               <div className={styles.versionLocation}>
                 <div className={styles.version}>
                   <h3>Version</h3>
-                  <p>2024 © Edition</p>
+                  <p>2025 © Edition</p>
                 </div>
                 <div className={styles.location}>
                   <h3>Location</h3>
-                  <p>Paris</p>
+                  <p>Selma, NC</p>
+                </div>
+                <div className={styles.location}>
+                  <h3>GitHub</h3>
+                  <p><a href="https://github.com/daniellereth" target="_blank" rel="noopener noreferrer">GitHub Profile</a></p>
                 </div>
               </div>
-              <div className={styles.socials}>
+              {/* <div className={styles.socials}>
                 <h3>Socials</h3>
                 <div className={styles.socialsLinks}>
                   <Magnetic>
@@ -272,7 +280,7 @@ export default function Footer() {
                     <p>Little Big Connection</p>
                   </Magnetic>
                 </div>
-              </div>
+              </div> */}
             </div>
           </div>
         </motion.div>

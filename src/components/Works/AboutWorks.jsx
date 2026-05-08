@@ -490,11 +490,11 @@ export default function AboutWorks() {
             technical teams and stakeholders, focusing on features that deliver business value
             while maintaining code quality and user experience.
           </p>
-          <div className={styles.buttonDiv}>
+          {/* <div className={styles.buttonDiv}>
             <Rounded onClick={() => router.push("/contact")}>
               <p>Let’s Work Together</p>
             </Rounded>
-          </div>
+          </div> */}
         </motion.div>
 
         {selectedTech && (

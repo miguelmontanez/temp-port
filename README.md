@@ -1,6 +1,6 @@
 # Danielle Reth - Portfolio
 
-> A modern, interactive Next.js portfolio showcasing Product Owner expertise with a hybrid Product, Business & Tech profile — combining AMOA skills and full-stack development capabilities.
+> A modern, interactive Next.js portfolio showcasing Senior E-commerce Developer expertise — specializing in building high-performing, conversion-focused online stores across Shopify, WooCommerce, and custom web technologies.
 
 [![Next.js](https://img.shields.io/badge/Next.js-13.4-black?style=flat&logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-18.2-blue?style=flat&logo=react)](https://reactjs.org/)
@@ -33,20 +33,20 @@
 
 ## 🎯 Overview
 
-This portfolio application showcases **Danielle Reth** as a **value-driven Product Owner** with 7+ years of experience in B2B/B2C digital products and digital transformation. Built with cutting-edge web technologies, it demonstrates a unique hybrid profile combining Product expertise, AMOA skills, and full-stack technical capabilities.
+This portfolio application showcases **Danielle Reth** as a **Senior E-commerce Developer** with 7+ years of experience building high-performing online stores. Built with cutting-edge web technologies, it demonstrates expertise in Shopify, WooCommerce, WordPress, React, and Next.js with a strong focus on conversion optimization and results-driven development.
 
 ### Purpose
-- Showcase professional experience with proven business impact metrics (TotalEnergies: 98 user stories, 95% UAT acceptance, +26% leads, -35% cart abandonment, +40% form completions)
-- Present hybrid Product, Business & Tech profile as convergence point between technical and business teams
-- Demonstrate 5+ professional projects across multiple technology stacks
-- Enable direct contact for Product Owner opportunities (freelance/CDI)
+- Showcase professional experience building e-commerce solutions with proven business impact metrics
+- Present results-driven approach combining technical excellence with business acumen
+- Demonstrate 5+ featured projects across multiple e-commerce platforms and custom builds
+- Enable direct contact for E-commerce development opportunities (freelance/contract missions)
 
 ### Target Sectors
-- FinTech
-- SaaS
-- E-commerce
-- B2B Digital Products
-- Digital Transformation Projects
+- E-commerce & Online Retail
+- SaaS & Software Solutions
+- Digital Product Development
+- B2B Online Stores
+- Custom Store Development
 
 ---
 
@@ -65,11 +65,11 @@ This portfolio application showcases **Danielle Reth** as a **value-driven Produ
 - **Direct project links** (mobile) for instant access
 - **Technology cards** with detailed descriptions in modal popups
 
-### 3. **Business-Focused Content**
-- Real metrics from TotalEnergies (2024-2025): **98 user stories (95% UAT acceptance), 108 web pages, -35% cart abandonment, +40% form completions, +26% incoming leads**
-- **3 core services** clearly defined: Product Strategy & Roadmap Planning, Technical Solutions Architecture, Digital Transformation & AMOA Expertise
-- **30+ technologies** showcased with icons and descriptions (React, Drupal 7-10, MERN, Laravel, Angular, Next.js)
-- **Featured case studies** demonstrating measurable ROI and business impact
+### 3. **E-commerce Expertise Showcase**
+- **Real results:** High-performance stores with conversion optimization and revenue growth metrics
+- **3 core services** clearly defined: E-commerce Website Development, Shopify & Theme Development, Payment Integration & Optimization
+- **20+ technologies** showcased with icons and descriptions (Shopify, WooCommerce, React, Next.js, PHP, JavaScript, Stripe, PayPal)
+- **Featured case studies** of successful e-commerce implementations demonstrating ROI and business impact
 
 ### 4. **Fully Responsive Design**
 - Desktop-first design with tablet and mobile adaptations
@@ -252,16 +252,16 @@ danielle-reth-Portfolio/
 2. **Landing Hero**
    - Animated repeating name slider: "Danielle Reth - Danielle Reth - Danielle Reth..."
    - Scroll-triggered horizontal animation (GSAP ScrollTrigger)
-   - Professional title: "Value-driven Product Owner — Hybrid Product, Business & Tech Profile"
-   - Three key points: 7+ years B2B/B2C experience, Product Owner | AMOA & Tech-savvy Full-Stack profile, 5 languages (FR/RU/EN/UA/MD)
+   - Professional title: "Senior E-commerce Developer — Shopify, WooCommerce, Next.js, React"
+   - Three key points: 7+ years of high-performing online stores, E-commerce Specialist | Conversion-focused & Performance-driven, Shopify • WooCommerce • React • Next.js • WordPress
    - Parallax scroll effects on text
 
-3. **Description/About Section**
+3. **Description/Services Section**
    - Word-by-word animated text reveal (Framer Motion)
-   - Value proposition: "Value-driven Product Owner with 7+ years in B2B/B2C digital products and digital transformation"
-   - TotalEnergies results: 98 user stories (95% UAT acceptance), 108 pages, -35% cart abandonment, +40% forms, +26% leads
-   - "About me" call-to-action button (magnetic effect)
-   - Emphasizes dual AMOA and technical background transforming complex needs into measurable ROI
+   - Value proposition: "Senior E-commerce Developer building high-performing, scalable e-commerce solutions tailored to your business goals"
+   - Focus on: Conversion optimization, Performance optimization, Responsive design, Results-driven approach
+   - "Explore My Work" call-to-action button (magnetic effect)
+   - Emphasizes technical expertise combined with business acumen for revenue growth
 
 4. **Projects Showcase**
    - **5 Featured Projects:**
@@ -281,7 +281,7 @@ danielle-reth-Portfolio/
    - Project thumbnails in continuous loop
 
 6. **Footer**
-   - Call-to-action: "Let's work together"
+   - Call-to-action: "Let's build your high-performing e-commerce store that drives results"
    - Contact button with magnetic effect
    - Scroll-based animation (rises from bottom)
    - Social/contact links
@@ -300,9 +300,9 @@ danielle-reth-Portfolio/
 
 **Sections:**
 1. **AboutHeader**
-   - Title: "Value-driven Product Owner"
-   - Subtitle: "AMOA & Tech Full-Stack profile"
-   - Third line: "Bridging Business, Product Management & Technology"
+   - Title: "Senior E-commerce Developer"
+   - Subtitle: "Shopify, WooCommerce, Custom Stores"
+   - Third line: "Crafting Scalable, Conversion-Focused Solutions"
 
 2. **GlobeSection**
    - Animated CSS globe visualization
@@ -311,48 +311,51 @@ danielle-reth-Portfolio/
 
 3. **AboutImageSection**
    - **Introduction**
-     - Value-driven Product Owner with 7+ years in B2B/B2C digital products and digital transformation
-     - Hybrid Product, Business & Tech profile as convergence point between business teams, IT, and clients
-     - Combines AMOA expertise with full-stack development skills
+     - Senior E-commerce Developer with 7+ years building high-performing online stores
+     - Deep technical expertise combined with strong business acumen
+     - Specializes in creating scalable, conversion-focused solutions tailored to business goals
+     - From small business stores to complex custom builds, delivers clean, maintainable code
    - **Profile Image**
      - Parallax scroll effect
      - Professional photo
    - **Differentiation Statement**
-     - Explains what differentiates from "purely functional" Product Owners
-     - Triple competence: Product expertise + Full-stack technical skills + Business acumen
+     - Results-driven approach focusing on conversion and revenue growth
+     - Combines technical excellence with deep understanding of e-commerce best practices
+     - Emphasis on performance optimization, user experience, and business metrics
    - **Proven Results**
-     - TotalEnergies (2024-2025): 98 user stories (95% UAT acceptance), 108 pages, -35% cart, +40% forms, +26% leads
-     - Managing 5 international teams, 45+ requirement workshops
+     - High-performing stores with measurable revenue impact
+     - Conversion optimization expertise with track record
+     - Experience across Shopify, WooCommerce, custom platforms, and modern frameworks
    - **My Background** (3 key areas with animated GIF icons)
-     - Product Expertise: Backlog Management, User Stories, Sprint Planning, OKRs, Prioritization (RICE/MoSCoW), UAT
-     - Full-Stack Technical Skills: React, Drupal 7-10, MERN, Laravel, Angular, Next.js, TypeScript, API REST
-     - Business Acumen: 7 years B2B/B2C (360 vehicles sold, 14M€ revenue), 5 languages (FR C2, RU C2, EN C1, UA C1, MD C1)
+     - E-commerce Expertise: Shopify, WooCommerce, WordPress, Custom Stores, Theme Development, Payment Integration
+     - Technical Skills: React, Next.js, JavaScript, PHP, HTML/CSS, Responsive Design, API Integration
+     - Business Focus: Conversion optimization, Performance optimization, Revenue growth, User experience, Mobile commerce
    - **What Drives Me**
-     - Measurable Business Impact (ROI, conversion optimization, lead generation)
-     - Technical & Functional Bridge (transform complex needs, challenge dev teams)
-     - Agile Product Leadership (Jira, Confluence, Figma, Google Analytics, Miro)
+     - Building stores that convert and generate real ROI
+     - Clean, scalable, maintainable code architecture
+     - Detail-oriented execution on every project
+     - Delivering exceptional value and exceeding expectations
 
 4. **AboutServices** - 3 Core Services
-   - **01: Product Strategy & Roadmap Planning**
-     - Define and prioritize product roadmaps aligning technical feasibility with business objectives
-     - Agile/Scrum, OKRs, data-driven prioritization (RICE/MoSCoW)
-     - Backlog management, product discovery, UAT coordination
-     - Focus on delivering value with clear KPIs and measurable business impact
+   - **01: E-commerce Website Development**
+     - Design and build high-performing, scalable e-commerce solutions tailored to business goals
+     - Shopify and WooCommerce stores to custom builds with React/Next.js
+     - Conversion-focused experiences that drive real results
+     - Every store optimized for performance, user experience, and revenue growth
      - Icon: Animated GIF
 
-   - **02: Technical Solutions Architecture**
-     - Design and implement scalable, performance-optimized web applications
-     - Full-stack platforms: React, Drupal 7-10, MERN, Laravel, Angular, Next.js
-     - REST APIs, conversion optimization, user engagement
-     - CI/CD pipelines for continuous deployment
+   - **02: Shopify & Theme Development**
+     - Specialize in building custom Shopify stores and responsive theme solutions
+     - Blend aesthetics with functionality for maximum store potential
+     - Complete store setup, custom theme development, app integrations, performance optimization
+     - Maximize store potential and customer satisfaction
      - Icon: Animated GIF
 
-   - **03: Digital Transformation & AMOA Expertise**
-     - Lead complex web ecosystem migrations and digital transformation initiatives
-     - Manage technical execution while ensuring business continuity
-     - Bridge between technical and business teams
-     - Conduct requirement workshops, align stakeholders across international teams
-     - Deliver solutions with measurable ROI
+   - **03: Payment Integration & Optimization**
+     - Integrate robust payment solutions (Stripe, PayPal, other gateways) with advanced customizations
+     - Enhance user experience and checkout optimization
+     - Inventory management systems and conversion-focused features
+     - Ensure seamless store operations with features that drive conversions and loyalty
      - Icon: Animated GIF
 
    - Animated dots and scroll-based circle shrinking effect (desktop)

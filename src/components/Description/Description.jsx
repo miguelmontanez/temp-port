@@ -7,7 +7,7 @@ import Rounded from "../../common/RoundedButton/RoundedButton";
 
 export default function Description() {
   const phrase =
-    "Value-driven Product Owner with 7+ years in B2B/B2C digital products and digital transformation. Hybrid Product, Business & Tech profile — I act as the convergence point between business, IT, and clients, with a strong ability to prioritize and deliver solutions with measurable impact.";
+    "Senior E-commerce Developer with 7+ years building high-performing online stores. I specialize in Shopify, WooCommerce, and custom solutions that drive real revenue growth. My results-driven approach combines technical excellence with deep business acumen, delivering scalable, conversion-focused experiences tailored to your goals.";
   const description = useRef(null);
   const isInView = useInView(description);
   const router = useRouter();
@@ -36,14 +36,11 @@ export default function Description() {
           })}
         </p>
         <motion.p variants={opacity} animate={isInView ? "open" : "closed"}>
-          TotalEnergies results (2024-2025): 98 user stories delivered with 95% UAT acceptance,
-          108 web pages created and optimized, -35% cart abandonment, +40% form completions,
-          +26% incoming leads. My dual AMOA and technical background transforms complex needs
-          into products that generate measurable ROI.
+          From e-commerce platforms to custom builds, I deliver solutions that don't just look great but drive measurable results. My expertise spans store optimization, conversion rate improvement, payment integration, and performance enhancement. Every project is built with clean code, attention to detail, and a focus on exceeding expectations and delivering real value to your business.
         </motion.p>
         <div data-scroll data-scroll-speed={0.1}>
           <Rounded className={styles.button} onClick={handleNavigate}>
-            <p>About me</p>
+            <p>Explore my work</p>
           </Rounded>
         </div>
       </div>

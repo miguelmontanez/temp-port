@@ -56,7 +56,7 @@ export default function Home() {
     <div className={styles.landing}>
       <div className={styles.firstDescription}>
         <p>
-          Value-driven Product Owner — Hybrid Product, Business & Tech Profile
+          Senior E-commerce Developer — Shopify, WooCommerce, Next.js, React
         </p>
       </div>
       <Image
@@ -84,9 +84,9 @@ export default function Home() {
             fill="white"
           />
         </svg>
-        <p>7+ years of B2B/B2C experience</p>
-        <p>Product Owner | AMOA & Tech-savvy Full-Stack profile</p>
-        <p>5 languages (FR/RU/EN/UA/MD) — Paris | Remote | Open to relocation</p>
+        <p>High-performing online stores</p>
+        <p>E-commerce Specialist | Conversion-focused & Performance-driven</p>
+        <p>Shopify • WooCommerce • React • Next.js • WordPress — Remote | Open to opportunities</p>
       </div>
     </div>
   );

@@ -14,11 +14,11 @@ export default function AboutHeader() {
         transition={{ duration: 0.6 }}
         className={styles.aboutTitle}
       >
-        Value-driven Product Owner
+        Senior E-commerce Developer
         <br />
-        AMOA & Tech Full-Stack profile
+        Shopify, WooCommerce, Custom Stores
         <br />
-        Bridging Business, Product Management & Technology
+        Crafting Scalable, Conversion-Focused Solutions
       </motion.h2>
     </header>
   );
